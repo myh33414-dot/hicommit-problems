@@ -5,7 +5,7 @@ int main()
     int d,m,y;
     scanf("%d%d%d",&d ,&m,&y);
 
-    if (m < 1 || m > 12)
+    if (m < 1 || m > 12 || y < 1)
     {
         printf("INVALID");
     }
