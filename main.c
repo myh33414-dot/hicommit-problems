@@ -27,17 +27,13 @@ printf ("C");
 {
 printf ("D+");
 }
-else if (4.0 <=i&& i<4.8+0.2)
+else if (4.0 <i&& i<5)
 {
 printf ("D");
 }
-else if  (i<4.0)
+else
 {
 printf ("F");
-}
-else 
-{
-printf ("D");
 }
 return 0;
 }
