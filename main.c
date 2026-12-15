@@ -35,7 +35,7 @@ else
 }
 else 
 {
-printf ("INVALID");
+printf ("VALID");
 }
   return 0;
 }
