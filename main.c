@@ -37,7 +37,7 @@ printf ("F");
 }
 else 
 {
-printf ("f");
+printf ("D");
 }
 return 0;
 }
