@@ -3,7 +3,7 @@ int main()
 {
 float i;
 scanf ("%f",&i);
-if (9.0 <=i&& i>=10.0)
+if (9.0 <=i&& i>10.0)
 {
 printf ("A");
 }
