@@ -2,7 +2,7 @@
 #include <stdio.h>
 int main()
 {
-    intd,m,y;
+    int d,m,y;
     scanf("%d%d%d",&d &m,&y);
 
     if (m < 1 || m > 12)
