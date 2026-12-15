@@ -6,6 +6,6 @@ for (int s=1; s<=g;s++)
 {
 g +=s;
 }
-printf ("%d",s);
+printf ("%d",g);
   return 0;
 }
