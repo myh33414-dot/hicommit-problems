@@ -1,12 +1,12 @@
 #include <stdio.h>
 int main() 
 {
-int s,g=0;
-scanf ("%d",&s)
-for (int s=1; s<=g;s++)
+int i,n,s=0;
+scanf ("%d",&n);
+for (i=1; i<=n;i++)
 {
-g +=s;
+s +=i;
 }
-printf ("%d",g);
+printf ("%d",s);
   return 0;
 }
