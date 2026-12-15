@@ -49,13 +49,13 @@ int main()
         }
         else // khong phai nam nhuan 
         {
-            if (d <= 28)
+            if (d <= 29)
             {
-                printf("VALID");
+                printf("INVALID");
             }
             else
             {
-              printf("INVALID");
+              printf("VALID");
             }
         }
     }
