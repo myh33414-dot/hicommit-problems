@@ -31,9 +31,13 @@ else if (4.0 <=i&& i<4.8+0.2)
 {
 printf ("D");
 }
-else
+else if  (i<4.0)
 {
 printf ("F");
+}
+else 
+{
+printf ("f");
 }
 return 0;
 }
