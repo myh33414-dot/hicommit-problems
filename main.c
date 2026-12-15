@@ -7,7 +7,7 @@ if (9.0 <=i&& i>=10.0)
 {
 printf ("A");
 }
-else if (9.0 <=i&& i>=8.9)
+else if (8.0 <=i&& i>=8.9)
 {
 printf ("B+");
 }
