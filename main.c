@@ -23,11 +23,11 @@ printf ("C+");
 {
 printf ("C");
 }
-  else if (5.0 <=i&& i<5)
+  else if (5.0 <=i && i<5.5)
 {
 printf ("D+");
 }
-else if (4.0 <i&& i<5)
+else if (4.0 <=i && i<5)
 {
 printf ("D");
 }
