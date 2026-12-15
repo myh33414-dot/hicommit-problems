@@ -5,7 +5,7 @@ int main()
     int d, m, y;
     scanf("%d%d%d",&d,&m,&y);
 
-    if (m<1 || m>12)// nho hon 1 hoac on hon 12 auto sai
+    if (m<1||m>12)// nho hon 1 hoac on hon 12 auto sai
     {
         printf("INVALID");
     }
@@ -13,39 +13,39 @@ int main()
     {
         printf("INVALID");
     }
-    else if (m == 1 || m == 3 || m == 5 || m == 7 ||m == 8 || m == 10 || m == 12)//31 ngay
+    else if (m == 1||m == 3||m == 5||m == 7||m == 8||m == 10||m == 12)//31 ngay
     {
-        if (d >= 31)
+        if (d <= 31)
         {
-            printf("INVALID");
+            printf("VALID");
         }
           else
         {
-            printf("VALID");
+            printf("INVALID");
         }
     }
     else if (m == 4 || m == 6 || m == 9 || m == 11)// 30
     {
-        if (d >= 30)
+        if (d <= 30)
         {
-        printf("INVALID");
+        printf("VALID");
         }
         else
         {
-        printf("VALID");
+        printf("INVALID");
         }
     }
     else if (m == 2)
     {
         if (y % 400 == 0 || y % 4 == 0 && y % 100 != 0)// nam nhuan nek
         {
-            if (d <= 29)
+            if (d >= 29)
             {
-                printf("VALID");
+                printf("INVALID");
             }
             else
             {
-                printf("INVALID");
+                printf("VALID");
             }
         }
         else // khong phai nam nhuan 
