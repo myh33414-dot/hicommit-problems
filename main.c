@@ -19,7 +19,7 @@ if ( y % 400 == 0 || y%4 ==0 && y % 100 !=0 )
   return 0;
   }
   }
-else 
+else if (m == 4||m==6||m==9||m==11)
   {
   if (d >=31)
   {
@@ -32,6 +32,10 @@ else
   return 0;
   }
   }
+}
+else 
+{
+printf ("INVALID");
 }
   return 0;
 }
