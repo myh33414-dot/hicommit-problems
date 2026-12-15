@@ -11,10 +11,12 @@ if ( y % 400 == 0 || y%4 ==0 && y % 100 !=0 )
   if (d <=30)
   {
   printf ("INVALID");
+  return 0;
   }
   else
   {
   printf ("VALID");
+  return 0;
   }
   }
 else 
@@ -22,10 +24,12 @@ else
   if (d >=31)
   {
   printf ("INVALID");
+  return 0;
   }
 else 
   {
   printf ("VALID");
+  return 0;
   }
   }
 }
