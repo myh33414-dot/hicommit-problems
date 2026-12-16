@@ -12,7 +12,7 @@ printf ("NO");
   }
 else 
   {
-for ( i=1; i<=n;i=I+1)
+for ( i=1; i<=n;i=i+1)
     {
       if (n%i==0)
           {
