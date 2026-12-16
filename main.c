@@ -1,16 +1,12 @@
 #include <stdio.h>
 int main() 
 {
-int i,o;
-scanf("%d",&i)
-  for (int o=1,o<=i,o++)
+int n,gt;
+scanf("%d",&n)
+  for (int i=1;i<=n;i=i+1)
   {
-o +=i;
-
-
+gt =gt *i;
   }
-
-
-  
+printf("%d",,gt);
   return 0;
 }
