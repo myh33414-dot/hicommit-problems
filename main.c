@@ -1,5 +1,6 @@
 #include <stdio.h>
 int main() 
+{
 int i,n;
 int gt=1;
 scanf("%d", &n);
