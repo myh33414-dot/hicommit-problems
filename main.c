@@ -12,7 +12,7 @@ n/= 10;
 }
 while (n>0);
 {
-printf ("%d",count)
+printf ("%d",count);
 }
   return 0;
 }
