@@ -21,7 +21,7 @@ for ( i=1; i<=n;i=i+1)
     }
     if (count ==2)
     {
-    printf ("yes");
+    printf ("YES");
     }
 else 
     {
