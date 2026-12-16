@@ -8,6 +8,6 @@ scanf("%d", &n);
   {
 gt =gt *i;
   }
-printf("%d",,gt);
+printf("%d",gt);
   return 0;
 }
