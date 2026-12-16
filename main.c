@@ -7,24 +7,12 @@ int main()
 scanf("%d%d",&i,&n);
 do 
 {
-count = count +1;
-n/= 10
+count++;
+n/= 10;
 }
-whike (n>0);
+while (n>0);
 {
 printf ("%d",count)
 }
-  return 0;
-}
-
-
-
-
-
-
-}
-  
-  
-  
   return 0;
 }
